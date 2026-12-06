@@ -17,7 +17,7 @@ My work centers on framing *what* spatial qualities we need to measure and *why*
 
 #### 📂 Featured Research Repositories
 * [`sentient-space-framework`](https://github.com/laleba/sentient-space-framework) — Conceptual architecture & methodology for physiological spatial evaluation.
-* [https://github.com/laleba/ArchiRobie](https://github.com/laleba/ArchiRobie) — System topology for multi-agent architectural knowledge workflows.
+* [`ArchiRobie`](https://github.com/laleba/ArchiRobie) — System topology for multi-agent architectural knowledge workflows.
 * [`architects-roadmap-Generator_mvp`](https://github.com/laleba/architects-roadmap-Generator_mvp) — AI-assisted personalized learning & career roadmap generator for architects.
 ---
 
