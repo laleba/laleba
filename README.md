@@ -1,5 +1,5 @@
 ### Assoc. Prof. Dr. Lale Başarır
-**Architect | Researcher | Founder & Director of [UMAI Lab](https://umailab.com)**
+**Architect | Researcher @ Izmir University of Economics | Founder & Director of [UMAI Lab](https://umailab.com)**
 
 I am an Associate Professor in the Department of Architecture at **İzmir University of Economics** (Türkiye) and the founder of **[UMAI Lab](https://umailab.com)** (*Unified Methods of Artificial Intelligence Lab*, est. 2022), an independent 8-member interdisciplinary research collective bringing together architects, designers, engineers, and AI researchers.
 
