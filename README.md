@@ -9,7 +9,7 @@ My work centers on framing *what* spatial qualities we need to measure and *why*
 
 #### 🔬 Core Research Axes & UMAI Lab Initiatives
 
-* **Sentient Space Framework:** Translating traditionally "unmeasurable" qualitative spatial experiences into structured diagnostic criteria through occupant physiological and behavioral data (EDA, HRV).
+* **Sentient Space Framework:** Translating traditionally "unmeasurable" qualitative spatial experiences into structured diagnostic criteria through occupant physiological and behavioral data.
 * **[ArchiRobie](https://github.com/laleba/ArchiRobie):** An AI apprentice learning the architectural design process—conceptualizing multi-agent architectural workflows, datasets, and human-AI co-creation topologies.
 * **ArchiJury *(UMAI Lab)*:** An interpretive LLM-based model and dataset framework to evaluate architectural design competition entries and support design critique.
 * **Local Intelligence *(UMAI Lab)*:** *Architecture2Music | Music2Architecture* — A multi-modal generative AI approach bridging architectural space, cultural heritage, and sensory translation.
