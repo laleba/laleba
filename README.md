@@ -18,7 +18,7 @@ My work centers on framing *what* spatial qualities we need to measure and *why*
 #### 📂 Featured Research Repositories
 * [`sentient-space-framework`](https://github.com/laleba/sentient-space-framework) — Conceptual architecture & methodology for physiological spatial evaluation.
 * [`archirobie-agent-architecture`](https://github.com/laleba/archirobie-agent-architecture) — System topology for multi-agent architectural knowledge workflows.
-
+* [`architects-roadmap-Generator_mvp`](https://github.com/laleba/architects-roadmap-Generator_mvp) — AI-assisted personalized learning & career roadmap generator for architects.
 ---
 
 📫 **Academic & Research Inquiries:** lale.basarir@ieu.edu.tr | ORCID: 0000-0001-8620-6429 / Google Scholar (https://scholar.google.com/citations?user=g1q7THYAAAAJ&hl=en)
